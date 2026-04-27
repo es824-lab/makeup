@@ -1,0 +1,328 @@
+body {
+    background-color: #f8f9fa;
+    margin: 40px;
+    font-family: 'Pretendard', sans-serif;
+}
+
+.base {
+    position: relative;
+    width: 1200px;
+    height: 700px;
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+.item {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: none;
+}
+
+.cotton {
+    top: 100px;
+    left: 50px;
+    width: 110px;
+    height: 110px;
+    background-color: #d9e9ec;
+    border-radius: 20px;
+}
+
+.toner {
+    top: 95px;
+    left: 190px;
+    width: 130px;
+    height: 130px;
+    background-color: #b2bfc2;
+    border-radius: 50%;
+}
+
+.toner::after {
+    content: "토너";
+    position: absolute;
+    border: 2px solid #333;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lotion {
+    top: 250px;
+    left: 60px;
+    width: 120px;
+    height: 35px;
+    background-color: #d9e9ec;
+}
+
+.tool {
+    position: absolute;
+    top: 50px;
+    left: 380px;
+    width: 400px;
+    height: 500px;
+}
+
+
+.mirror {
+    top: 0;
+    left: 0;
+    width: 380px;
+    height: 180px;
+    border-radius: 90px;
+    border: 8px solid  #8e9a94; 
+    box-sizing: border-box;
+    background: linear-gradient(
+        135deg, 
+        rgba(255, 255, 255, 0.4) 0%, 
+        rgba(255, 255, 255, 0.1) 40%, 
+        rgba(255, 255, 255, 0) 50%, 
+        rgba(255, 255, 255, 0.1) 60%, 
+        rgba(255, 255, 255, 0.4) 100%
+    ) #abb6b0; 
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.2), 0 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+
+.hairroll {
+    top: 210px;
+    left: 20px;
+    width: 100px;
+    height: 100px;
+    background-color: #333;
+    color: #fff;
+    border-radius: 50%;
+}
+
+.glasses {
+    top: 240px;
+    left: 150px;
+    width: 180px;
+    height: 70px;
+    background-color: transparent;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, transparent 40%, #333 40%, #333 60%, transparent 60%) no-repeat center / 100% 4px;
+}
+
+.glasses::before, .glasses::after {
+    content: "";
+    width: 75px;
+    height: 65px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border: 4px solid #333;
+    border-radius: 15px 15px 35px 35px; 
+    box-sizing: border-box;
+}
+
+
+.color {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 300px;
+    height: 600px;
+}
+
+.pouch {
+    top: 0;
+    right: 0;
+    width: 220px;
+    height: 100px;
+    background-color: #f4a7c0;
+    border-radius: 5px;
+}
+
+.cushion {
+    top: 180px;
+    right: 50px;
+    width: 130px;
+    height: 130px;
+    background-color: #a11d21;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.lip {
+    top: 280px;
+    right: 0;
+    width: 80px;
+    height: 80px;
+    background-color: #e94e77;
+    border-radius: 50%;
+    color: #fff;
+}
+
+.brush {
+    top: 450px;
+    right: 20px;
+    width: 200px;
+    height: 30px;
+    background-color: #3d0e28;
+    border-radius: 15px;
+    color: #fff;
+    transform: rotate(-25deg);
+}
+
+.brush::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    width: 50px;
+    height: 60px;
+    background-color: #fce4ec;
+    border-radius: 50% 20% 20% 50%;
+    z-index: -1;
+}
+
+.accessorybox {
+    position: absolute;
+    top: 500px;
+    left: 350px;
+    width: 120px;
+    height: 120px;
+    background-color: #c5d08c; 
+    border-radius: 8px; 
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.1); 
+    overflow: hidden; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.accessorybox::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 100%;
+    background-color: #ffffff; 
+    opacity: 0.8;
+}
+
+.accessorybox::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    background-color: #ffffff; 
+    opacity: 0.8;
+}
+
+
+
+
+
+.lenscase {
+    position: absolute;
+    top: 530px;
+    right: 550px;
+    width: 100px;
+    height: 50px;
+    background-color: transparent;
+    border: none; 
+}
+.lenscase::before {
+    content: "L"; 
+    position: absolute;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    background-color: #fff176; 
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #666;
+    box-sizing: border-box;
+}
+
+.lenscase::after {
+    content: "R"; 
+    position: absolute;
+    right: 0;
+    width: 50px;
+    height: 50px;
+    background-color: #eeeeee; 
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #666;
+    box-sizing: border-box;
+}
+
+
+
+.ringbox {
+    position: absolute;
+    bottom: 50px;
+    left: 50px;
+    width: 240px;
+    height: 240px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    background-color: #e3f2fd;
+    border-top: 2px solid #000;
+    border-left: 2px solid #000;
+    box-sizing: border-box;
+}
+
+.cell {
+    border-right: 2px solid #000;
+    border-bottom: 2px solid #000;
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+}
+
+.ringbox .label {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+}
+
+.ring {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background-color: #ffd700; 
+    border: 2px solid #daa520;
+    margin: auto; 
+    
+    
+    box-shadow: 0 0 8px 2px rgba(255, 223, 0, 0.6);
+    
+    
+    transition: all 0.3s ease;
+}
+
+
+.ring:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 0 15px 5px rgba(255, 223, 0, 0.9);
+    cursor: pointer;
+}
+
+
+
+
+
+
+
